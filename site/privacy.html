@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/_style.css"><title>隐私政策 Privacy Policy — Tether</title></head><body>
+<header><div class="wrap"><a class="brand" href="/"><img src="/icon.png" alt="">Tether</a><nav><a href="/support">支持</a><a href="/privacy">隐私</a></nav></div></header>
+<main class="wrap">
+<h1>隐私政策</h1>
+<p class="muted">生效日期：2026 年 12 月 19 日 · 运营方：YOUR COMPANY</p>
+<h2>概述</h2>
+<p>Tether 由 iPhone App、Mac 上的后台服务（tether）与中转服务器（relay.example.com）组成。手机与 Mac 之间的全部内容（项目列表、对话、图片、文件、通知正文）均经端到端加密，密钥只保存在手机钥匙串和 Mac 的 ~/.tether 目录中。中转服务器只转发密文，无法读取内容。</p>
+<h2>不收集的信息</h2>
+<ul>
+<li>不需要注册账号，不收集姓名、邮箱、电话等个人信息。</li>
+<li>不包含广告、统计分析或第三方追踪 SDK，不跨 App 或网站追踪。</li>
+<li>不保存对话、代码、图片或文件内容。</li>
+</ul>
+<h2>中转服务器保存的信息</h2>
+<p>为转发消息与推送通知，中转服务器保存以下技术数据：</p>
+<ul>
+<li>每台 Mac：随机生成的设备标识、公钥、tether 版本号、首次与最近连接时间。</li>
+<li>每部已配对设备：随机生成的设备标识、访问令牌的哈希值、Apple 推送令牌及其环境、配对与最近使用时间。</li>
+</ul>
+<p>以上数据在解除配对时删除。IP 地址仅用于频率限制，在内存中短暂保留，不写入数据库或日志。服务器运行日志只记录设备标识与事件类型，按容量滚动覆盖。</p>
+<h2>推送通知</h2>
+<p>推送经 Apple 推送通知服务（APNs）发送。推送中的标题与正文为密文，由手机上的通知扩展解密后显示；Apple 与中转服务器只看到「有新的回复」等占位文字。</p>
+<h2>相机、相册与 Face ID</h2>
+<p>相机用于扫描配对二维码和拍照发送；相册用于选择和保存图片；Face ID 用于 App 锁。这些数据只在本机处理，或经端到端加密发送到用户自己的 Mac。</p>
+<h2>数据删除</h2>
+<p>在 App「设置」中解除配对，或在 Mac 上执行 <code>tether devices remove</code>，即删除中转服务器上对应的记录。执行 <code>tether uninstall</code> 会同时删除 Mac 上的全部 Tether 数据。删除 App 会移除手机上的密钥。</p>
+<h2>服务提供方</h2>
+<p>中转服务器位于新西兰，网络经 Cloudflare 提供传输与防护。</p>
+<h2>联系方式</h2>
+<p>support@example.com · YOUR COMPANY</p>
+
+<section class="lang">
+<h1>Privacy Policy</h1>
+<p class="muted">Effective 19 December 2026 · Operated by YOUR COMPANY</p>
+<p>Tether consists of the iPhone app, a background service on your Mac (tether) and a relay server (relay.example.com). All content exchanged between the phone and the Mac — project lists, conversations, images, files and notification text — is end-to-end encrypted. Keys are stored only in the iPhone keychain and in ~/.tether on the Mac. The relay forwards ciphertext and cannot read it.</p>
+<h3>What we do not collect</h3>
+<p>No account is required. We do not collect names, email addresses or phone numbers, include no advertising, analytics or third-party tracking SDKs, and do not store conversation, code, image or file content.</p>
+<h3>What the relay stores</h3>
+<p>For each Mac: a random identifier, its public key, the tether version and first/last connection times. For each paired device: a random identifier, a hash of its access token, its Apple push token and environment, and pairing/last-used times. These records are deleted when the device is unpaired. IP addresses are used only for rate limiting, kept briefly in memory and never written to the database or logs. Server logs contain only device identifiers and event types and are rotated by size.</p>
+<h3>Push notifications</h3>
+<p>Notifications are delivered through Apple Push Notification service. Titles and bodies are encrypted and decrypted on the device by a notification service extension; Apple and the relay only see placeholder text.</p>
+<h3>Camera, photos and Face ID</h3>
+<p>Used only for scanning the pairing code, taking or choosing images to send to your own Mac, saving images, and locking the app. Processed on the device or sent end-to-end encrypted to your Mac.</p>
+<h3>Deleting data</h3>
+<p>Unpair in Settings, or run <code>tether devices remove</code> on the Mac, to delete the relay records. <code>tether uninstall</code> also removes all Tether data from the Mac. Deleting the app removes the keys from the phone.</p>
+<h3>Contact</h3>
+<p>support@example.com · YOUR COMPANY</p>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 YOUR COMPANY</span><span><a href="/privacy">隐私政策 Privacy</a> · <a href="/support">技术支持 Support</a></span></div></footer></body></html>

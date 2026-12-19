@@ -1,0 +1,39 @@
+services:
+  relay:
+    build: { context: ., dockerfile: relay/Dockerfile }
+    image: tether-relay:latest
+    container_name: tether-relay
+    restart: always
+    env_file:
+      - path: relay.env
+        required: false
+    environment:
+      TRUST_PROXY: "1"
+      APNS_KEY_ID: YOUR_APNS_KEY_ID
+      APNS_TEAM_ID: YOUR_TEAM_ID
+      APNS_TOPIC: com.example.Tether
+      APNS_KEY_PATH: /secrets/apns.p8
+    volumes:
+      - ./data:/data
+      - ./secrets/apns.p8:/secrets/apns.p8:ro
+    networks: [npm_network, default]
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+
+  demo:
+    build: { context: ., dockerfile: demo.Dockerfile }
+    image: tether-demo:latest
+    container_name: tether-demo
+    restart: always
+    depends_on: [relay]
+    env_file: demo.env
+    environment:
+      TETHER_RELAY: http://tether-relay:8080
+      TETHER_PUBLIC_RELAY: relay.example.com
+      TETHER_DEMO_PAIR_FILE: /pair/demo-pair.txt
+    volumes:
+      - ./demo-home:/home/demo/.tether
+      - ./data:/pair
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+
+networks:
+  npm_network: { external: true }

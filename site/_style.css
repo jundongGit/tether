@@ -1,0 +1,33 @@
+:root{--fg:#1a1d23;--muted:#5b6270;--line:#e4e7ec;--bg:#ffffff;--soft:#f5f7fa;--accent:#1677ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg)}
+body{font:16px/1.7 -apple-system,BlinkMacSystemFont,"Inter","PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--fg)}
+.brand img{width:32px;height:32px;border-radius:8px}
+nav a{margin-left:20px;color:var(--muted);font-size:15px}
+h1{font-size:40px;line-height:1.2;margin:56px 0 12px}
+h2{font-size:22px;margin:40px 0 8px}
+h3{font-size:17px;margin:24px 0 4px}
+p,li{color:#2c313a}
+.lead{font-size:19px;color:var(--muted);margin:0 0 28px}
+.code{display:flex;align-items:center;gap:12px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto}
+.code span{flex:1;white-space:nowrap}
+.code button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;color:var(--fg);display:flex;align-items:center;gap:6px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:32px 0}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px}
+.card svg{width:24px;height:24px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:10px 0 4px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;position:relative;padding-left:40px;margin:14px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.badge{display:inline-block;margin-top:8px}
+.muted{color:var(--muted)}
+.lang{border-top:1px solid var(--line);margin-top:48px;padding-top:8px}
+footer{border-top:1px solid var(--line);margin-top:64px}
+footer .wrap{padding:24px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:600px){h1{font-size:30px;margin-top:36px}nav a{margin-left:14px}}

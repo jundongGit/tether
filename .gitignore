@@ -1,0 +1,13 @@
+node_modules/
+dist/
+ios/build/
+ios/*.xcodeproj/xcuserdata/
+*.p8
+*.env
+secrets/
+data/
+demo-home/
+.DS_Store
+screen-mac/build/
+screen-mac/dist/
+relay.env

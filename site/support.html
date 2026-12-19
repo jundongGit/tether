@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/_style.css"><title>技术支持 Support — Tether</title></head><body>
+<header><div class="wrap"><a class="brand" href="/"><img src="/icon.png" alt="">Tether</a><nav><a href="/support">支持</a><a href="/privacy">隐私</a></nav></div></header>
+<main class="wrap">
+<h1>技术支持</h1>
+<p class="lead">联系邮箱：<a href="mailto:support@example.com">support@example.com</a>，一般在两个工作日内回复。</p>
+<h2>安装</h2>
+<div class="code"><span>curl -fsSL https://relay.example.com/install.sh | sh</span></div>
+<p>要求 macOS 12 或更高版本、已安装 Claude Code 与 tmux（未安装 tmux 时安装程序会通过 Homebrew 安装）。</p>
+<h2>常见问题</h2>
+<h3>手机上看不到会话</h3>
+<p>Tether 显示由 <code>tether new</code> / <code>tether claude</code> 启动的会话，以及在 tmux 中运行的 Claude Code。直接在普通终端窗口运行的 claude 无法远程操作。</p>
+<h3>显示「Mac 未连接」</h3>
+<p>Mac 处于睡眠、关机或未联网状态。在 Mac 上执行 <code>tether status</code> 查看后台服务与中转服务器连接状态，<code>tether logs</code> 查看日志。</p>
+<h3>二维码过期</h3>
+<p>配对码 10 分钟内有效且只能使用一次，执行 <code>tether pair</code> 重新生成。</p>
+<h3>收不到通知</h3>
+<p>确认 iPhone「设置 > 通知 > Tether」已开启，以及 App「设置 > 通知」未设为关闭。</p>
+<h3>解除配对与卸载</h3>
+<p>手机端：设置 > 解除配对。Mac 端：<code>tether devices remove &lt;设备ID&gt;</code>；卸载：<code>tether uninstall</code>。</p>
+<section class="lang">
+<h1>Support</h1>
+<p>Email <a href="mailto:support@example.com">support@example.com</a>. We usually reply within two business days.</p>
+<h3>Sessions do not appear</h3>
+<p>Tether shows sessions started with <code>tether new</code> or <code>tether claude</code>, and Claude Code running inside tmux. Claude running in a plain terminal window cannot be reached remotely.</p>
+<h3>“Mac not connected”</h3>
+<p>The Mac is asleep, off or offline. Run <code>tether status</code> and <code>tether logs</code> on the Mac.</p>
+<h3>Pairing code expired</h3>
+<p>Codes are valid for 10 minutes and can be used once. Run <code>tether pair</code> for a new one.</p>
+<h3>Unpair or uninstall</h3>
+<p>On the phone: Settings › Unpair. On the Mac: <code>tether devices remove &lt;id&gt;</code>, or <code>tether uninstall</code> to remove everything.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 YOUR COMPANY</span><span><a href="/privacy">隐私政策 Privacy</a> · <a href="/support">技术支持 Support</a></span></div></footer></body></html>

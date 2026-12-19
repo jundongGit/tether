@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/_style.css"><title>Tether — Claude Code on your iPhone</title><meta name="description" content="在 iPhone 上查看和回复 Mac 上的 Claude Code。端到端加密。"></head><body>
+<header><div class="wrap"><a class="brand" href="/"><img src="/icon.png" alt="">Tether</a><nav><a href="/support">支持</a><a href="/privacy">隐私</a></nav></div></header>
+<main class="wrap">
+<h1>在 iPhone 上继续 Mac 上的 Claude Code</h1>
+<p class="lead">查看进度、回复消息、处理确认请求、发送图片和文件。内容端到端加密，中转服务器无法读取。</p>
+<div class="code"><span id="cmd">curl -fsSL https://relay.example.com/install.sh | sh</span><button onclick="navigator.clipboard.writeText(document.getElementById('cmd').textContent);this.lastChild.textContent='已复制'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制</span></button></div>
+<ol class="steps">
+<li>在 Mac 终端执行上面的命令，安装后台服务（macOS 12 及以上，需要 tmux，安装程序会提示）。</li>
+<li>在 iPhone 上打开 Tether，扫描终端显示的二维码。</li>
+<li>在 Mac 上用 <code>tether new</code> 或 <code>tether claude</code> 开始会话，手机上即可查看和回复。</li>
+</ol>
+<div class="grid">
+<div class="card"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><h3>端到端加密</h3><p>X25519 密钥交换 + ChaCha20-Poly1305。密钥只保存在手机与 Mac 上。</p></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><h3>完成与确认通知</h3><p>任务完成、等待确认时推送通知，通知内容同样加密。</p></div>
+<div class="card"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3>多台 Mac</h3><p>一部手机可配对多台 Mac，一台 Mac 可配对多部设备。</p></div>
+<div class="card"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>无需账号</h3><p>扫码即配对，不注册、不登录、不收集个人信息。</p></div>
+</div>
+<h2>常用命令</h2>
+<div class="code"><span>tether new [名称] [目录]  ·  tether ls  ·  tether attach  ·  tether pair  ·  tether devices  ·  tether status</span></div>
+<section class="lang">
+<h2>English</h2>
+<p>Tether lets you follow and reply to Claude Code sessions running on your Mac from your iPhone: read progress, answer prompts, approve actions and send images or files. Everything is end-to-end encrypted; the relay server only forwards ciphertext.</p>
+<p>Run the command above in Terminal on your Mac (macOS 12 or later), then scan the QR code it shows with the Tether app. Start sessions with <code>tether new</code> or <code>tether claude</code>.</p>
+<p class="muted">Tether is an independent product by YOUR COMPANY and is not affiliated with Anthropic. Claude Code is a product of Anthropic PBC.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 YOUR COMPANY</span><span><a href="/privacy">隐私政策 Privacy</a> · <a href="/support">技术支持 Support</a></span></div></footer></body></html>
